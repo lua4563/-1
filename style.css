@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a; /* 교재 느낌의 어두운 배경 */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ----- 1. 헤더 영역 (Header) ----- */
+header {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: transparent; /* 메인 배경이 보이도록 투명하게 설정 */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff; /* 마우스 올렸을 때 흰색으로 강조 */
+}
+
+/* ----- 2. 메인 영역 (Hero Section) ----- */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: calc(100vh - 80px); /* 화면에 꽉 차게 정렬 */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+   
+.welcome-text {
+    font-size: 20px;
+    color: #aaaaaa;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.description {
+    max-width: 600px;
+    color: #888888;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+/* DOWNLOAD CV 버튼 */
+.cv-button {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+
+.cv-button:hover {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+/* 마우스 모양 아이콘 */
+.scroll-icon {
+    margin-top: 15px;
+    width: 20px;
+    height: 30px;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    position: relative;
+}
+
+.scroll-icon::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 6px;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
